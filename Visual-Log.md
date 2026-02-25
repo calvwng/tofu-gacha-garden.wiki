@@ -48,6 +48,10 @@
 
 <img width="1172" height="974" alt="Screenshot 2026-02-13 183842" src="https://github.com/user-attachments/assets/e2c339f8-b375-45a0-8071-40a0c0349dbe" />
 
-# After uploading and hooking up the custom images, I was done
+# After uploading and hooking up the custom images, I set up the GH Page hosting and was done!
+
+<img width="949" height="1101" alt="image" src="https://github.com/user-attachments/assets/7151f2c5-96fe-4b0d-97e6-e05676683795" />
+
+<img width="951" height="1099" alt="image" src="https://github.com/user-attachments/assets/e73e72ce-4d46-4658-9e1e-2d2e32dc02a7" />
 
 <img width="825" height="1024" alt="image" src="https://github.com/user-attachments/assets/a0011c99-cc11-4899-8c4b-b973c4460907" />

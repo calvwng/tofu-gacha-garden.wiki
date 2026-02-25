@@ -1,11 +1,30 @@
 # Started in Gemini > Canvas
+
+- Built most of the prototype with Gemini 3 Pro as a Canvas artifact
+- Couldn't seem to handle rendering my chat-uploaded images to on page
+- Gemini favored creation of SVG visuals instead
+- Gemini's revision history is navigated through a back/forward arrow; wish this was more flexible like Claude's
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b55d657d-777d-4ded-8ef9-f92a8dad3783" />
 
 # Migrated to Claude > Artifact (basic web chat; not Code nor Cowork)
+
+- Claude with Sonnet 4.5 Extended was just as good at coding, but seemed to not handle SVG creation as well
+- Claude kept claiming that it would be able to render my [chat-/project-]uploaded images on the page, but the image upload kept failing with a reported "network error" despite all other network activity working fine. It also claimed it could use an image I uploaded to the Project the chat was in, but it seemed that was also a false hallucination.
+- Claude's revision history is navigated through a dropdown; good flexibility
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b453812a-4128-4bef-8848-ab4ab8e4f9a7" />
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1631541b-5d9c-4d85-a226-03da244f7414" />
 
 
 # Migrated to GitHub > Codespace
+
+- Eventually I resorted to GitHub Codespaces because it was closest to normal development environments (VS Code on the web) so I knew I would've been able to upload and use image assets within a project
+- GitHub Copilot with free tier models (like up to GPT-4.1) wasn't great compared to Gemini and Claude models, but luckily I was mostly done with core functionality by this point and was focusing on integrating my custom images
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb40f424-1e01-456c-b6c2-11c8f490f657" />
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7552aaba-5126-4d36-a846-1429f24e8469" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/34206e5a-3229-482c-adb0-b245d3e648a2" />

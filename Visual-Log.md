@@ -4,5 +4,8 @@
 # Migrated to Claude > Artifact (basic web chat; not Code nor Cowork)
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b453812a-4128-4bef-8848-ab4ab8e4f9a7" />
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1631541b-5d9c-4d85-a226-03da244f7414" />
+
+
 # Migrated to GitHub > Codespace
 TBD

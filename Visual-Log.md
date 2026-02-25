@@ -22,9 +22,16 @@
 
 - Eventually I resorted to GitHub Codespaces because it was closest to normal development environments (VS Code on the web) so I knew I would've been able to upload and use image assets within a project
 - GitHub Copilot with free tier models (like up to GPT-4.1) wasn't great compared to Gemini and Claude models, but luckily I was mostly done with core functionality by this point and was focusing on integrating my custom images
+- I confirmed that I could easily upload and use custom image assets in the Codespace, and then wrote a small script to serve the web app on a dev server within the Codespace to make sure I could visually test changes
+- Then I moved on to generate the cartoon variations of Tofu the dog
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb40f424-1e01-456c-b6c2-11c8f490f657" />
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7552aaba-5126-4d36-a846-1429f24e8469" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/34206e5a-3229-482c-adb0-b245d3e648a2" />
+
+# Used Gemini Nano Banana to create character variations
+
+<img width="818" height="1367" alt="image" src="https://github.com/user-attachments/assets/9a73c3e7-6622-44ed-9f98-7b1454484aac" />
+

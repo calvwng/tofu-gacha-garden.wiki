@@ -3,6 +3,7 @@
 - Built most of the prototype with Gemini 3 Pro as a Canvas artifact
 - Couldn't seem to handle rendering my chat-uploaded images to on page
 - Gemini favored creation of SVG visuals instead
+- Gemini also froze up and crashed every now and then...
 - Gemini's revision history is navigated through a back/forward arrow; wish this was more flexible like Claude's
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b55d657d-777d-4ded-8ef9-f92a8dad3783" />

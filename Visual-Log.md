@@ -39,4 +39,14 @@
 
 <img width="741" height="1092" alt="image" src="https://github.com/user-attachments/assets/5ef82732-665c-4649-8301-32813faa6437" />
 
+# Used Adobe Express integration within Google Gemini to crop and download character variations from the grids Gemini kept wanting to generate
 
+- The Adobe Express integration chiclet doesn't always show (I'm not sure why; maybe there's a partial rollout), but here's more or less what the process looked like (captured the UX from another time I was able to see and use it):
+
+<img width="596" height="497" alt="Screenshot 2026-02-13 183759" src="https://github.com/user-attachments/assets/5d056add-cf47-4c22-95ba-ab001c6d983c" />
+
+<img width="1172" height="974" alt="Screenshot 2026-02-13 183842" src="https://github.com/user-attachments/assets/e2c339f8-b375-45a0-8071-40a0c0349dbe" />
+
+# After uploading and hooking up the custom images, I was done
+
+<img width="825" height="1024" alt="image" src="https://github.com/user-attachments/assets/a0011c99-cc11-4899-8c4b-b973c4460907" />

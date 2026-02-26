@@ -55,3 +55,14 @@
 <img width="951" height="1099" alt="image" src="https://github.com/user-attachments/assets/e73e72ce-4d46-4658-9e1e-2d2e32dc02a7" />
 
 <img width="825" height="1024" alt="image" src="https://github.com/user-attachments/assets/a0011c99-cc11-4899-8c4b-b973c4460907" />
+
+<hr/>
+
+# Follow-up vibe-coding experiments
+
+- Tried out Codex for async vibe-coding; I'm able to leave the chat, return later, review/iterate, and open a PR that gets auto-reviewed by Codex.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/62403982-92e8-43db-a780-e76b290f243d" />
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c51e99a-3c3f-4a5d-a30f-d0e35cbc9179" />
+
